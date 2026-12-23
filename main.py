@@ -1,0 +1,1 @@
+print("Solam Dunya")
